@@ -13,7 +13,6 @@ import com.futurae.sdk.public_api.exception.FTKeystoreException
 import com.futurae.sdk.public_api.exception.FTKeystoreOperationException
 import com.futurae.sdk.public_api.exception.FTLockInvalidConfigurationException
 import com.futurae.sdk.public_api.exception.FTLockMechanismUnavailableException
-import com.futurae.sdk.public_api.exception.FTMigrationFailedException
 
 object SdkWrapper {
 
@@ -40,7 +39,6 @@ object SdkWrapper {
                 is FTInvalidStateException -> {
                     RootNavigationEvent.Home
                 }
-                is FTMigrationFailedException,
                 is FTCorruptedStateException -> {
                     RootNavigationEvent.Recovery
                 }

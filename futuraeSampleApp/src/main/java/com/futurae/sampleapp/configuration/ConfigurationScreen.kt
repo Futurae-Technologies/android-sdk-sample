@@ -205,13 +205,6 @@ private fun ConfigurationScreenComposable(
                     },
                     text = TextWrapper.Resource(R.string.corrupt_v1_db)
                 )
-                ActionButton(
-                    modifier = Modifier.fillMaxWidth(),
-                    onClick = {
-                        FuturaeDebugUtil.corruptV1Keys(appContext)
-                    },
-                    text = TextWrapper.Resource(R.string.corrupt_v1_keys)
-                )
             }
 
             ActionButton(
